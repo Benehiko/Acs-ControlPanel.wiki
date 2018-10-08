@@ -2,7 +2,7 @@
 
 ## Installation
 
-_**This guide has been written under the pretence that it will be installed on an Ubuntu18 server although this can be done anywhere else**_
+_**This guide has been written under the pretence that it will be installed on an Ubuntu18 server although this can be done on other systems**_
 
     sudo apt update
     sudo apt install mysql-server
